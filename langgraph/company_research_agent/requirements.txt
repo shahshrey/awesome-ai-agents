@@ -1,4 +1,4 @@
-langchain-openai==0.2.10
+langchain-openai==1.1.14
 langchain-core==0.3.24
 langgraph==0.2.60
 langgraph-checkpoint-postgres==2.0.9
