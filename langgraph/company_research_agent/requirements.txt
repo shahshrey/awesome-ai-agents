@@ -1,8 +1,8 @@
 langchain-openai==0.2.10
 langchain-core==0.3.24
-langgraph==0.2.60
+langgraph==1.0.10rc1
 langgraph-checkpoint-postgres==2.0.9
-langgraph[postgres]==0.2.60
+langgraph[postgres]==1.0.10rc1
 python-dotenv==1.0.1
 tavily-python==0.5.0
 langgraph-cli[inmem]==0.1.75
