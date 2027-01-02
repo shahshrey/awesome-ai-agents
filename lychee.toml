@@ -1,0 +1,6 @@
+exclude = [
+  # Local address of the server that `langgraph dev` starts.
+  '^http://127\.0\.0\.1:2024(/docs)?/?$',
+  # LinkedIn answers link checkers with status 999; the profile opens in a browser.
+  '^https://www\.linkedin\.com/in/shreyshahh/$',
+]
