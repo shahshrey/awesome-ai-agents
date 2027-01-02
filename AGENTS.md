@@ -5,7 +5,7 @@ A collection of example AI agents in Python. Each example is a separate project 
 ## Layout
 
 - `agno/`, `langgraph/`, `strands/`, `openai-sdk/voice-agents/`, `A2A/`: one folder per framework, one subfolder per example.
-- Each example's `README.md` covers its setup, API keys and run command. `langgraph/tax-filer-agent` has no README; start with its `app.py` and `.env.example`.
+- Each example's `README.md` covers its setup, API keys and run command. Check the file name in the run command: `mythical_creature_designer_agent` has no `app.py`, although its README says so. `langgraph/tax-filer-agent` has no README; start with its `app.py` and `.env.example`.
 - The root `README.md` links to some of the examples, not all.
 
 ## Install
@@ -20,13 +20,13 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 
 ## Checks
 
-There are no tests and no CI. The `tests/` folder that the A2A README mentions does not exist. From the root:
+There are no tests, and CI runs only a CodeQL scan. The `tests/` folder that the A2A README mentions does not exist. From the root:
 
 ```bash
 # Syntax
 git ls-files -z '*.py' | xargs -0 python3 -m py_compile
 
-# Check links (needs lychee: https://github.com/lycheeverse/lychee)
+# Check links (needs lychee: https://github.com/lycheeverse/lychee). Run `git add` on new files first.
 git ls-files -z '*.md' '*.MD' | xargs -0 lychee --no-progress --max-retries 2 --accept '100..=103,200..=299,403,429'
 ```
 
