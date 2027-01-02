@@ -20,13 +20,13 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 
 ## Checks
 
-There are no tests, and CI runs only a CodeQL scan. The `tests/` folder that the A2A README mentions does not exist. From the root:
+There are no tests, and CI runs only a CodeQL scan. The `tests/` folder that the A2A README mentions does not exist. Run these from the root. They skip untracked files, so run `git add` on new files first.
 
 ```bash
 # Syntax
 git ls-files -z '*.py' | xargs -0 python3 -m py_compile
 
-# Check links (needs lychee: https://github.com/lycheeverse/lychee). Run `git add` on new files first.
+# Check links (needs lychee: https://github.com/lycheeverse/lychee)
 git ls-files -z '*.md' '*.MD' | xargs -0 lychee --no-progress --max-retries 2 --accept '100..=103,200..=299,403,429'
 ```
 
